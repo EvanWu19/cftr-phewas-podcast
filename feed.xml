@@ -8,11 +8,47 @@
     <atom:link href="https://evanwu19.github.io/cftr-phewas-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 11:14:20 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:15:03 +0000</lastBuildDate>
     <itunes:author>Runyu</itunes:author>
     <itunes:summary>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Science"/>
+    <item>
+      <title>Ep 740: Review: Mramba LK 2024</title>
+      <description>Review: Mramba LK 2024</description>
+      <guid isPermaLink="false">2026-11-28-ep4</guid>
+      <pubDate>Sat, 28 Nov 2026 07:04:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-08-23-ep3.mp3" length="27095421" type="audio/mpeg"/>
+      <itunes:title>Ep 740: Review: Mramba LK 2024</itunes:title>
+      <itunes:episode>740</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 739: Review: Sparapani RA 2022</title>
+      <description>Review: Sparapani RA 2022</description>
+      <guid isPermaLink="false">2026-11-28-ep3</guid>
+      <pubDate>Sat, 28 Nov 2026 07:03:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-08-20-ep4.mp3" length="22717893" type="audio/mpeg"/>
+      <itunes:title>Ep 739: Review: Sparapani RA 2022</itunes:title>
+      <itunes:episode>739</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 738: Chen X 2026</title>
+      <description>Chen X 2026</description>
+      <guid isPermaLink="false">2026-11-28-ep2</guid>
+      <pubDate>Sat, 28 Nov 2026 07:02:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-11-28-ep2.mp3" length="28066245" type="audio/mpeg"/>
+      <itunes:title>Ep 738: Chen X 2026</itunes:title>
+      <itunes:episode>738</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 737: Tavtigian SV 2020</title>
+      <description>Tavtigian SV 2020</description>
+      <guid isPermaLink="false">2026-11-28-ep1</guid>
+      <pubDate>Sat, 28 Nov 2026 07:01:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-11-28-ep1.mp3" length="27079725" type="audio/mpeg"/>
+      <itunes:title>Ep 737: Tavtigian SV 2020</itunes:title>
+      <itunes:episode>737</itunes:episode>
+    </item>
     <item>
       <title>Ep 736: Review: Chen S 2018</title>
       <description>Review: Chen S 2018</description>
