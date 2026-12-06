@@ -8,11 +8,47 @@
     <atom:link href="https://evanwu19.github.io/cftr-phewas-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 11:13:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:13:19 +0000</lastBuildDate>
     <itunes:author>Runyu</itunes:author>
     <itunes:summary>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Science"/>
+    <item>
+      <title>Ep 768: Review: Martinez-Millana A 2018</title>
+      <description>Review: Martinez-Millana A 2018</description>
+      <guid isPermaLink="false">2026-12-05-ep4</guid>
+      <pubDate>Sat, 05 Dec 2026 07:04:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-08-17-ep4.mp3" length="21859341" type="audio/mpeg"/>
+      <itunes:title>Ep 768: Review: Martinez-Millana A 2018</itunes:title>
+      <itunes:episode>768</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 767: Review: Jin X 2025</title>
+      <description>Review: Jin X 2025</description>
+      <guid isPermaLink="false">2026-12-05-ep3</guid>
+      <pubDate>Sat, 05 Dec 2026 07:03:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-08-17-ep3.mp3" length="23972205" type="audio/mpeg"/>
+      <itunes:title>Ep 767: Review: Jin X 2025</itunes:title>
+      <itunes:episode>767</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 766: Du M 2026</title>
+      <description>Du M 2026</description>
+      <guid isPermaLink="false">2026-12-05-ep2</guid>
+      <pubDate>Sat, 05 Dec 2026 07:02:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-12-05-ep2.mp3" length="27063453" type="audio/mpeg"/>
+      <itunes:title>Ep 766: Du M 2026</itunes:title>
+      <itunes:episode>766</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 765: Gray PE 2027</title>
+      <description>Gray PE 2027</description>
+      <guid isPermaLink="false">2026-12-05-ep1</guid>
+      <pubDate>Sat, 05 Dec 2026 07:01:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-12-05-ep1.mp3" length="25579749" type="audio/mpeg"/>
+      <itunes:title>Ep 765: Gray PE 2027</itunes:title>
+      <itunes:episode>765</itunes:episode>
+    </item>
     <item>
       <title>Ep 764: Review: van Buuren S 2023</title>
       <description>Review: van Buuren S 2023</description>
