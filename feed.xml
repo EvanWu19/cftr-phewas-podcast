@@ -8,11 +8,47 @@
     <atom:link href="https://evanwu19.github.io/cftr-phewas-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 11:14:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:14:40 +0000</lastBuildDate>
     <itunes:author>Runyu</itunes:author>
     <itunes:summary>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Science"/>
+    <item>
+      <title>Ep 776: Review: Rigby RA 2014</title>
+      <description>Review: Rigby RA 2014</description>
+      <guid isPermaLink="false">2026-12-07-ep4</guid>
+      <pubDate>Mon, 07 Dec 2026 07:04:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-08-22-ep3.mp3" length="21058149" type="audio/mpeg"/>
+      <itunes:title>Ep 776: Review: Rigby RA 2014</itunes:title>
+      <itunes:episode>776</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 775: Review: Cole TJ 2010</title>
+      <description>Review: Cole TJ 2010</description>
+      <guid isPermaLink="false">2026-12-07-ep3</guid>
+      <pubDate>Mon, 07 Dec 2026 07:03:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-08-21-ep4.mp3" length="26246877" type="audio/mpeg"/>
+      <itunes:title>Ep 775: Review: Cole TJ 2010</itunes:title>
+      <itunes:episode>775</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 774: Sharif B 2026</title>
+      <description>Sharif B 2026</description>
+      <guid isPermaLink="false">2026-12-07-ep2</guid>
+      <pubDate>Mon, 07 Dec 2026 07:02:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-12-07-ep2.mp3" length="28892013" type="audio/mpeg"/>
+      <itunes:title>Ep 774: Sharif B 2026</itunes:title>
+      <itunes:episode>774</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 773: Xu F 2026</title>
+      <description>Xu F 2026</description>
+      <guid isPermaLink="false">2026-12-07-ep1</guid>
+      <pubDate>Mon, 07 Dec 2026 07:01:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-12-07-ep1.mp3" length="28661685" type="audio/mpeg"/>
+      <itunes:title>Ep 773: Xu F 2026</itunes:title>
+      <itunes:episode>773</itunes:episode>
+    </item>
     <item>
       <title>Ep 772: Review: Shi X 2021</title>
       <description>Review: Shi X 2021</description>
