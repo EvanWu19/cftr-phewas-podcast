@@ -8,11 +8,47 @@
     <atom:link href="https://evanwu19.github.io/cftr-phewas-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:14:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 11:14:15 +0000</lastBuildDate>
     <itunes:author>Runyu</itunes:author>
     <itunes:summary>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Science"/>
+    <item>
+      <title>Ep 784: Review: Cole 2026</title>
+      <description>Review: Cole 2026</description>
+      <guid isPermaLink="false">2026-12-09-ep4</guid>
+      <pubDate>Wed, 09 Dec 2026 07:04:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-08-31-ep4.mp3" length="21086829" type="audio/mpeg"/>
+      <itunes:title>Ep 784: Review: Cole 2026</itunes:title>
+      <itunes:episode>784</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 783: Review: Zimbalist 2025</title>
+      <description>Review: Zimbalist 2025</description>
+      <guid isPermaLink="false">2026-12-09-ep3</guid>
+      <pubDate>Wed, 09 Dec 2026 07:03:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-08-31-ep3.mp3" length="23695797" type="audio/mpeg"/>
+      <itunes:title>Ep 783: Review: Zimbalist 2025</itunes:title>
+      <itunes:episode>783</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 782: Corpas M 2026</title>
+      <description>Corpas M 2026</description>
+      <guid isPermaLink="false">2026-12-09-ep2</guid>
+      <pubDate>Wed, 09 Dec 2026 07:02:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-12-09-ep2.mp3" length="28169829" type="audio/mpeg"/>
+      <itunes:title>Ep 782: Corpas M 2026</itunes:title>
+      <itunes:episode>782</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 781: Barillà C 2026</title>
+      <description>Barillà C 2026</description>
+      <guid isPermaLink="false">2026-12-09-ep1</guid>
+      <pubDate>Wed, 09 Dec 2026 07:01:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-12-09-ep1.mp3" length="27447549" type="audio/mpeg"/>
+      <itunes:title>Ep 781: Barillà C 2026</itunes:title>
+      <itunes:episode>781</itunes:episode>
+    </item>
     <item>
       <title>Ep 780: Review: Santos IKSD 2024</title>
       <description>Review: Santos IKSD 2024</description>
