@@ -8,11 +8,47 @@
     <atom:link href="https://evanwu19.github.io/cftr-phewas-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 11:13:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:13:47 +0000</lastBuildDate>
     <itunes:author>Runyu</itunes:author>
     <itunes:summary>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Science"/>
+    <item>
+      <title>Ep 804: Review: Sarafoglou K 2026</title>
+      <description>Review: Sarafoglou K 2026</description>
+      <guid isPermaLink="false">2026-12-14-ep4</guid>
+      <pubDate>Mon, 14 Dec 2026 07:04:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-09-21-ep3.mp3" length="22656213" type="audio/mpeg"/>
+      <itunes:title>Ep 804: Review: Sarafoglou K 2026</itunes:title>
+      <itunes:episode>804</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 803: Review: Hernandez M 2026</title>
+      <description>Review: Hernandez M 2026</description>
+      <guid isPermaLink="false">2026-12-14-ep3</guid>
+      <pubDate>Mon, 14 Dec 2026 07:03:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-09-18-ep3.mp3" length="20781765" type="audio/mpeg"/>
+      <itunes:title>Ep 803: Review: Hernandez M 2026</itunes:title>
+      <itunes:episode>803</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 802: Fu S 2026</title>
+      <description>Fu S 2026</description>
+      <guid isPermaLink="false">2026-12-14-ep2</guid>
+      <pubDate>Mon, 14 Dec 2026 07:02:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-12-14-ep2.mp3" length="26181381" type="audio/mpeg"/>
+      <itunes:title>Ep 802: Fu S 2026</itunes:title>
+      <itunes:episode>802</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 801: Canson DM 2026</title>
+      <description>Canson DM 2026</description>
+      <guid isPermaLink="false">2026-12-14-ep1</guid>
+      <pubDate>Mon, 14 Dec 2026 07:01:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-12-14-ep1.mp3" length="26145117" type="audio/mpeg"/>
+      <itunes:title>Ep 801: Canson DM 2026</itunes:title>
+      <itunes:episode>801</itunes:episode>
+    </item>
     <item>
       <title>Ep 800: Review: Elhakeem A 2022</title>
       <description>Review: Elhakeem A 2022</description>
