@@ -8,11 +8,65 @@
     <atom:link href="https://evanwu19.github.io/cftr-phewas-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 11:13:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:14:00 +0000</lastBuildDate>
     <itunes:author>Runyu</itunes:author>
     <itunes:summary>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Science"/>
+    <item>
+      <title>Ep 812: Review: Noel PH 2010</title>
+      <description>Review: Noel PH 2010</description>
+      <guid isPermaLink="false">2026-12-16-ep4</guid>
+      <pubDate>Wed, 16 Dec 2026 07:04:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-10-08-ep3.mp3" length="23845077" type="audio/mpeg"/>
+      <itunes:title>Ep 812: Review: Noel PH 2010</itunes:title>
+      <itunes:episode>812</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 811: Review: Heude B 2019</title>
+      <description>Review: Heude B 2019</description>
+      <guid isPermaLink="false">2026-12-16-ep3</guid>
+      <pubDate>Wed, 16 Dec 2026 07:03:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-10-07-ep4.mp3" length="22711605" type="audio/mpeg"/>
+      <itunes:title>Ep 811: Review: Heude B 2019</itunes:title>
+      <itunes:episode>811</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 808: Review: Van Camp PJ 2019</title>
+      <description>Review: Van Camp PJ 2019</description>
+      <guid isPermaLink="false">2026-12-15-ep4</guid>
+      <pubDate>Tue, 15 Dec 2026 07:04:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-10-02-ep4.mp3" length="21605061" type="audio/mpeg"/>
+      <itunes:title>Ep 808: Review: Van Camp PJ 2019</itunes:title>
+      <itunes:episode>808</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 807: Review: Kralik M 2021</title>
+      <description>Review: Kralik M 2021</description>
+      <guid isPermaLink="false">2026-12-15-ep3</guid>
+      <pubDate>Tue, 15 Dec 2026 07:03:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-09-21-ep4.mp3" length="25361733" type="audio/mpeg"/>
+      <itunes:title>Ep 807: Review: Kralik M 2021</itunes:title>
+      <itunes:episode>807</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 806: Patrick Salome 2026</title>
+      <description>Patrick Salome 2026</description>
+      <guid isPermaLink="false">2026-12-15-ep2</guid>
+      <pubDate>Tue, 15 Dec 2026 07:02:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-12-15-ep2.mp3" length="27037269" type="audio/mpeg"/>
+      <itunes:title>Ep 806: Patrick Salome 2026</itunes:title>
+      <itunes:episode>806</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 805: Shaowen Zhu 2026</title>
+      <description>Shaowen Zhu 2026</description>
+      <guid isPermaLink="false">2026-12-15-ep1</guid>
+      <pubDate>Tue, 15 Dec 2026 07:01:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-12-15-ep1.mp3" length="25491213" type="audio/mpeg"/>
+      <itunes:title>Ep 805: Shaowen Zhu 2026</itunes:title>
+      <itunes:episode>805</itunes:episode>
+    </item>
     <item>
       <title>Ep 804: Review: Sarafoglou K 2026</title>
       <description>Review: Sarafoglou K 2026</description>
