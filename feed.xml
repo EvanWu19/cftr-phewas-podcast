@@ -8,7 +8,7 @@
     <atom:link href="https://evanwu19.github.io/cftr-phewas-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:14:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:40:21 +0000</lastBuildDate>
     <itunes:author>Runyu</itunes:author>
     <itunes:summary>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -30,6 +30,24 @@
       <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-10-07-ep4.mp3" length="22711605" type="audio/mpeg"/>
       <itunes:title>Ep 811: Review: Heude B 2019</itunes:title>
       <itunes:episode>811</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 810: Wang Y 2026</title>
+      <description>Wang Y 2026</description>
+      <guid isPermaLink="false">2026-12-16-ep2</guid>
+      <pubDate>Wed, 16 Dec 2026 07:02:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-12-16-ep2.mp3" length="10521813" type="audio/mpeg"/>
+      <itunes:title>Ep 810: Wang Y 2026</itunes:title>
+      <itunes:episode>810</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 809: Furutani T 2026</title>
+      <description>Furutani T 2026</description>
+      <guid isPermaLink="false">2026-12-16-ep1</guid>
+      <pubDate>Wed, 16 Dec 2026 07:01:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-12-16-ep1.mp3" length="25283109" type="audio/mpeg"/>
+      <itunes:title>Ep 809: Furutani T 2026</itunes:title>
+      <itunes:episode>809</itunes:episode>
     </item>
     <item>
       <title>Ep 808: Review: Van Camp PJ 2019</title>
