@@ -8,11 +8,47 @@
     <atom:link href="https://evanwu19.github.io/cftr-phewas-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:29:52 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:27:58 +0000</lastBuildDate>
     <itunes:author>Runyu</itunes:author>
     <itunes:summary>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Science"/>
+    <item>
+      <title>Ep 820: Review: Howe LD 2016</title>
+      <description>Review: Howe LD 2016</description>
+      <guid isPermaLink="false">2026-12-18-ep4</guid>
+      <pubDate>Fri, 18 Dec 2026 07:04:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-10-12-ep4.mp3" length="24141405" type="audio/mpeg"/>
+      <itunes:title>Ep 820: Review: Howe LD 2016</itunes:title>
+      <itunes:episode>820</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 819: Review: Wei R 2020</title>
+      <description>Review: Wei R 2020</description>
+      <guid isPermaLink="false">2026-12-18-ep3</guid>
+      <pubDate>Fri, 18 Dec 2026 07:03:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-10-12-ep3.mp3" length="26204589" type="audio/mpeg"/>
+      <itunes:title>Ep 819: Review: Wei R 2020</itunes:title>
+      <itunes:episode>819</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 818: Wu Z 2026</title>
+      <description>Wu Z 2026</description>
+      <guid isPermaLink="false">2026-12-18-ep2</guid>
+      <pubDate>Fri, 18 Dec 2026 07:02:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-12-18-ep2.mp3" length="12020037" type="audio/mpeg"/>
+      <itunes:title>Ep 818: Wu Z 2026</itunes:title>
+      <itunes:episode>818</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 817: Guzmán-Vega FJ 2026</title>
+      <description>Guzmán-Vega FJ 2026</description>
+      <guid isPermaLink="false">2026-12-18-ep1</guid>
+      <pubDate>Fri, 18 Dec 2026 07:01:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-12-18-ep1.mp3" length="13171629" type="audio/mpeg"/>
+      <itunes:title>Ep 817: Guzmán-Vega FJ 2026</itunes:title>
+      <itunes:episode>817</itunes:episode>
+    </item>
     <item>
       <title>Ep 816: Review: Pardo MDC 2014</title>
       <description>Review: Pardo MDC 2014</description>
