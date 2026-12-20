@@ -8,11 +8,47 @@
     <atom:link href="https://evanwu19.github.io/cftr-phewas-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:27:58 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:24:49 +0000</lastBuildDate>
     <itunes:author>Runyu</itunes:author>
     <itunes:summary>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Science"/>
+    <item>
+      <title>Ep 824: Review: Oliveira-Santos R 2025</title>
+      <description>Review: Oliveira-Santos R 2025</description>
+      <guid isPermaLink="false">2026-12-19-ep4</guid>
+      <pubDate>Sat, 19 Dec 2026 07:04:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-10-11-ep4.mp3" length="22341669" type="audio/mpeg"/>
+      <itunes:title>Ep 824: Review: Oliveira-Santos R 2025</itunes:title>
+      <itunes:episode>824</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 823: Review: Flegal KM 2009</title>
+      <description>Review: Flegal KM 2009</description>
+      <guid isPermaLink="false">2026-12-19-ep3</guid>
+      <pubDate>Sat, 19 Dec 2026 07:03:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-10-19-ep4.mp3" length="22999725" type="audio/mpeg"/>
+      <itunes:title>Ep 823: Review: Flegal KM 2009</itunes:title>
+      <itunes:episode>823</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 822: Zhang J 2026</title>
+      <description>Zhang J 2026</description>
+      <guid isPermaLink="false">2026-12-19-ep2</guid>
+      <pubDate>Sat, 19 Dec 2026 07:02:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-12-19-ep2.mp3" length="11736861" type="audio/mpeg"/>
+      <itunes:title>Ep 822: Zhang J 2026</itunes:title>
+      <itunes:episode>822</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 821: Banerjee A 2025</title>
+      <description>Banerjee A 2025</description>
+      <guid isPermaLink="false">2026-12-19-ep1</guid>
+      <pubDate>Sat, 19 Dec 2026 07:01:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-12-19-ep1.mp3" length="11939229" type="audio/mpeg"/>
+      <itunes:title>Ep 821: Banerjee A 2025</itunes:title>
+      <itunes:episode>821</itunes:episode>
+    </item>
     <item>
       <title>Ep 820: Review: Howe LD 2016</title>
       <description>Review: Howe LD 2016</description>
