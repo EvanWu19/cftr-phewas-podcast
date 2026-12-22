@@ -8,11 +8,47 @@
     <atom:link href="https://evanwu19.github.io/cftr-phewas-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 11:27:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:36:02 +0000</lastBuildDate>
     <itunes:author>Runyu</itunes:author>
     <itunes:summary>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Science"/>
+    <item>
+      <title>Ep 832: Review: Silva NJ 2023</title>
+      <description>Review: Silva NJ 2023</description>
+      <guid isPermaLink="false">2026-12-21-ep4</guid>
+      <pubDate>Mon, 21 Dec 2026 07:04:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-10-26-ep3.mp3" length="24198621" type="audio/mpeg"/>
+      <itunes:title>Ep 832: Review: Silva NJ 2023</itunes:title>
+      <itunes:episode>832</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 831: Review: Rigby 2004</title>
+      <description>Review: Rigby 2004</description>
+      <guid isPermaLink="false">2026-12-21-ep3</guid>
+      <pubDate>Mon, 21 Dec 2026 07:03:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-10-22-ep4.mp3" length="23538861" type="audio/mpeg"/>
+      <itunes:title>Ep 831: Review: Rigby 2004</itunes:title>
+      <itunes:episode>831</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 830: Redekop E 2025</title>
+      <description>Redekop E 2025</description>
+      <guid isPermaLink="false">2026-12-21-ep2</guid>
+      <pubDate>Mon, 21 Dec 2026 07:02:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-12-21-ep2.mp3" length="11000133" type="audio/mpeg"/>
+      <itunes:title>Ep 830: Redekop E 2025</itunes:title>
+      <itunes:episode>830</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 829: Bao Y 2026</title>
+      <description>Bao Y 2026</description>
+      <guid isPermaLink="false">2026-12-21-ep1</guid>
+      <pubDate>Mon, 21 Dec 2026 07:01:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-12-21-ep1.mp3" length="31478997" type="audio/mpeg"/>
+      <itunes:title>Ep 829: Bao Y 2026</itunes:title>
+      <itunes:episode>829</itunes:episode>
+    </item>
     <item>
       <title>Ep 828: Review: Cole 2014</title>
       <description>Review: Cole 2014</description>
