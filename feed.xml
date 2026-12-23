@@ -8,11 +8,47 @@
     <atom:link href="https://evanwu19.github.io/cftr-phewas-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:36:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:28:48 +0000</lastBuildDate>
     <itunes:author>Runyu</itunes:author>
     <itunes:summary>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Science"/>
+    <item>
+      <title>Ep 836: Review: Perumal N 2020</title>
+      <description>Review: Perumal N 2020</description>
+      <guid isPermaLink="false">2026-12-22-ep4</guid>
+      <pubDate>Tue, 22 Dec 2026 07:04:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-11-02-ep4.mp3" length="26886693" type="audio/mpeg"/>
+      <itunes:title>Ep 836: Review: Perumal N 2020</itunes:title>
+      <itunes:episode>836</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 835: Review: Kontopantelis E 2017</title>
+      <description>Review: Kontopantelis E 2017</description>
+      <guid isPermaLink="false">2026-12-22-ep3</guid>
+      <pubDate>Tue, 22 Dec 2026 07:03:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-10-30-ep4.mp3" length="26984781" type="audio/mpeg"/>
+      <itunes:title>Ep 835: Review: Kontopantelis E 2017</itunes:title>
+      <itunes:episode>835</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 834: Song Z 2025</title>
+      <description>Song Z 2025</description>
+      <guid isPermaLink="false">2026-12-22-ep2</guid>
+      <pubDate>Tue, 22 Dec 2026 07:02:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-12-22-ep2.mp3" length="10891557" type="audio/mpeg"/>
+      <itunes:title>Ep 834: Song Z 2025</itunes:title>
+      <itunes:episode>834</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 833: Wei CH 2022</title>
+      <description>Wei CH 2022</description>
+      <guid isPermaLink="false">2026-12-22-ep1</guid>
+      <pubDate>Tue, 22 Dec 2026 07:01:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-12-22-ep1.mp3" length="10979037" type="audio/mpeg"/>
+      <itunes:title>Ep 833: Wei CH 2022</itunes:title>
+      <itunes:episode>833</itunes:episode>
+    </item>
     <item>
       <title>Ep 832: Review: Silva NJ 2023</title>
       <description>Review: Silva NJ 2023</description>
