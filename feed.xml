@@ -8,11 +8,47 @@
     <atom:link href="https://evanwu19.github.io/cftr-phewas-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 11:29:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:34:04 +0000</lastBuildDate>
     <itunes:author>Runyu</itunes:author>
     <itunes:summary>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Science"/>
+    <item>
+      <title>Ep 848: Review: Corsi DJ 2017</title>
+      <description>Review: Corsi DJ 2017</description>
+      <guid isPermaLink="false">2026-12-25-ep4</guid>
+      <pubDate>Fri, 25 Dec 2026 07:04:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-11-10-ep3.mp3" length="21417045" type="audio/mpeg"/>
+      <itunes:title>Ep 848: Review: Corsi DJ 2017</itunes:title>
+      <itunes:episode>848</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 847: Review: Blagus R 2025</title>
+      <description>Review: Blagus R 2025</description>
+      <guid isPermaLink="false">2026-12-25-ep3</guid>
+      <pubDate>Fri, 25 Dec 2026 07:03:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-11-06-ep4.mp3" length="22416309" type="audio/mpeg"/>
+      <itunes:title>Ep 847: Review: Blagus R 2025</itunes:title>
+      <itunes:episode>847</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 846: Lee YA unclear — sheet lists 2026; Europe PMC record labels the volume 2024; references carry March 2025 access dates</title>
+      <description>Lee YA unclear — sheet lists 2026; Europe PMC record labels the volume 2024; references carry March 2025 access dates</description>
+      <guid isPermaLink="false">2026-12-25-ep2</guid>
+      <pubDate>Fri, 25 Dec 2026 07:02:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-12-25-ep2.mp3" length="10965261" type="audio/mpeg"/>
+      <itunes:title>Ep 846: Lee YA unclear — sheet lists 2026; Europe PMC record labels the volume 2024; references carry March 2025 access dates</itunes:title>
+      <itunes:episode>846</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 845: Li R 2026</title>
+      <description>Li R 2026</description>
+      <guid isPermaLink="false">2026-12-25-ep1</guid>
+      <pubDate>Fri, 25 Dec 2026 07:01:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-12-25-ep1.mp3" length="28852605" type="audio/mpeg"/>
+      <itunes:title>Ep 845: Li R 2026</itunes:title>
+      <itunes:episode>845</itunes:episode>
+    </item>
     <item>
       <title>Ep 844: Review: Leidman E 2018</title>
       <description>Review: Leidman E 2018</description>
