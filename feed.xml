@@ -8,11 +8,47 @@
     <atom:link href="https://evanwu19.github.io/cftr-phewas-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:33:06 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:35:31 +0000</lastBuildDate>
     <itunes:author>Runyu</itunes:author>
     <itunes:summary>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Science"/>
+    <item>
+      <title>Ep 856: Review: Weiskopf NG 2013</title>
+      <description>Review: Weiskopf NG 2013</description>
+      <guid isPermaLink="false">2026-12-27-ep4</guid>
+      <pubDate>Sun, 27 Dec 2026 07:04:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-08-16-ep3.mp3" length="23485053" type="audio/mpeg"/>
+      <itunes:title>Ep 856: Review: Weiskopf NG 2013</itunes:title>
+      <itunes:episode>856</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 855: Review: Tilling K 2014</title>
+      <description>Review: Tilling K 2014</description>
+      <guid isPermaLink="false">2026-12-27-ep3</guid>
+      <pubDate>Sun, 27 Dec 2026 07:03:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-11-15-ep4.mp3" length="21239493" type="audio/mpeg"/>
+      <itunes:title>Ep 855: Review: Tilling K 2014</itunes:title>
+      <itunes:episode>855</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 854: Kombeiz A 2026</title>
+      <description>Kombeiz A 2026</description>
+      <guid isPermaLink="false">2026-12-27-ep2</guid>
+      <pubDate>Sun, 27 Dec 2026 07:02:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-12-27-ep2.mp3" length="28911333" type="audio/mpeg"/>
+      <itunes:title>Ep 854: Kombeiz A 2026</itunes:title>
+      <itunes:episode>854</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 853: Chen H 2026</title>
+      <description>Chen H 2026</description>
+      <guid isPermaLink="false">2026-12-27-ep1</guid>
+      <pubDate>Sun, 27 Dec 2026 07:01:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-12-27-ep1.mp3" length="14037693" type="audio/mpeg"/>
+      <itunes:title>Ep 853: Chen H 2026</itunes:title>
+      <itunes:episode>853</itunes:episode>
+    </item>
     <item>
       <title>Ep 852: Review: Grellety E 2016</title>
       <description>Review: Grellety E 2016</description>
