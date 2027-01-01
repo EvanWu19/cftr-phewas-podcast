@@ -8,11 +8,47 @@
     <atom:link href="https://evanwu19.github.io/cftr-phewas-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 11:28:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:26:10 +0000</lastBuildDate>
     <itunes:author>Runyu</itunes:author>
     <itunes:summary>Daily one-paper-per-episode digest: CFTR variant interpretation, AI / bioinformatics tooling, and CF genetic modifiers. Two-host format (ALEX &amp; JORDAN).</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Science"/>
+    <item>
+      <title>Ep 872: Review: Ozonze O 2023</title>
+      <description>Review: Ozonze O 2023</description>
+      <guid isPermaLink="false">2026-12-31-ep4</guid>
+      <pubDate>Thu, 31 Dec 2026 07:04:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-08-30-ep3.mp3" length="21490869" type="audio/mpeg"/>
+      <itunes:title>Ep 872: Review: Ozonze O 2023</itunes:title>
+      <itunes:episode>872</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 871: Review: Leosdottir M 2025</title>
+      <description>Review: Leosdottir M 2025</description>
+      <guid isPermaLink="false">2026-12-31-ep3</guid>
+      <pubDate>Thu, 31 Dec 2026 07:03:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-08-29-ep4.mp3" length="21592101" type="audio/mpeg"/>
+      <itunes:title>Ep 871: Review: Leosdottir M 2025</itunes:title>
+      <itunes:episode>871</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 870: Beaudoin PA 2026</title>
+      <description>Beaudoin PA 2026</description>
+      <guid isPermaLink="false">2026-12-31-ep2</guid>
+      <pubDate>Thu, 31 Dec 2026 07:02:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-12-31-ep2.mp3" length="10886973" type="audio/mpeg"/>
+      <itunes:title>Ep 870: Beaudoin PA 2026</itunes:title>
+      <itunes:episode>870</itunes:episode>
+    </item>
+    <item>
+      <title>Ep 869: Kim H 2026</title>
+      <description>Kim H 2026</description>
+      <guid isPermaLink="false">2026-12-31-ep1</guid>
+      <pubDate>Thu, 31 Dec 2026 07:01:00 +0000</pubDate>
+      <enclosure url="https://pub-d39575d193664070a81a9da62c9ec5f8.r2.dev/2026-12-31-ep1.mp3" length="13012413" type="audio/mpeg"/>
+      <itunes:title>Ep 869: Kim H 2026</itunes:title>
+      <itunes:episode>869</itunes:episode>
+    </item>
     <item>
       <title>Ep 868: Review: Lewis AE 2023</title>
       <description>Review: Lewis AE 2023</description>
